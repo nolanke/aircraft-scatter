@@ -57,4 +57,4 @@ The times of its cycle and its JT65 tone are in `beacon.py`, its place and frequ
 
 ## Licence
 
-GPL, version 3: see `LICENSE`. The code comes from [Signals-Intelligence](https://github.com/nolanke/Signals-Intelligence), a monitor of the whole 2 m band.
+GPL, version 3: see `LICENSE`. The code comes from my monitor of the whole 2 m band.
